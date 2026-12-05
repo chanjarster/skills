@@ -111,6 +111,8 @@ pin-docs/
 
 **特殊**：`0-公共组件.md` 单独记录公共领域的代码索引。
 
+**摘要**：按 [references/workflows/6-写作规范.md](references/workflows/6-写作规范.md) 的「代码地图摘要规则」编写。只写职责与非显然约束，单条不超过 80 字，定位型条目不超过 40 字。
+
 **模板**：`references/templates/code-map.md`
 
 ### 1-技术文档-X/5-研究记录
