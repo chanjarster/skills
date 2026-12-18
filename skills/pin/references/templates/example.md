@@ -4,6 +4,7 @@ category: "{示例类别}"
 created: "{YYYY-MM-DD}"
 author: "{维护者}"
 maintained-by: pin skill
+doc-style: ASD-STE100
 ---
 
 # {示例名称}

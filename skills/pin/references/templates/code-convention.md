@@ -3,6 +3,7 @@ type: code-convention
 created: "{YYYY-MM-DD}"
 author: "{维护者}"
 maintained-by: pin skill
+doc-style: ASD-STE100
 ---
 
 # 代码规范

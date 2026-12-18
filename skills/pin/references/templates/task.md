@@ -5,6 +5,7 @@ status: "未开始"
 created: "{YYYY-MM-DD HH:mm}"
 author: "{维护者}"
 maintained-by: pin skill
+doc-style: ASD-STE100
 ---
 
 # 任务: {任务标题}

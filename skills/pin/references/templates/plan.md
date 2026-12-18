@@ -4,6 +4,7 @@ title: "{任务标题}"
 created: "{YYYY-MM-DD HH:mm}"
 author: "{维护者}"
 maintained-by: pin skill
+doc-style: ASD-STE100
 ---
 
 # 开发计划: {任务标题}

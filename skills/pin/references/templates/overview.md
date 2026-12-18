@@ -3,6 +3,7 @@ type: overview
 created: "{YYYY-MM-DD}"
 author: "{维护者}"
 maintained-by: pin skill
+doc-style: ASD-STE100
 ---
 
 # 项目概述

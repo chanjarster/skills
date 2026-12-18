@@ -4,6 +4,7 @@ domain: "{业务领域}"
 created: "{YYYY-MM-DD}"
 author: "{维护者}"
 maintained-by: pin skill
+doc-style: ASD-STE100
 ---
 
 # {业务领域} 操作手册

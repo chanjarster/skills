@@ -5,6 +5,7 @@ requirement: "{../0-业务知识/1-需求文档/N-<业务领域>.md}"
 created: "{YYYY-MM-DD}"
 author: "{维护者}"
 maintained-by: pin skill
+doc-style: ASD-STE100
 ---
 
 # {业务领域} 系统设计
